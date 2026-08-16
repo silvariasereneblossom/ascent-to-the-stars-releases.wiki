@@ -1,0 +1,25 @@
+# Paths — righteous and demonic
+
+## Righteous 正道
+
+The default road. Sect standing, market access, tribulations only at realm boundaries.
+Slower, steadier, and nothing hunts you.
+
+## Demonic 魔道
+
+Faster and stronger — more stats, faster cultivation, richer kill insight, demon grounds
+to hunt in, and each school's kit twisted into a crueler shape. The price:
+
+- **A tribulation at every breakthrough**, not just realm boundaries — and tribulations
+  carry real kill-pressure by design.
+- Inquisitors and hunters. The righteous world responds.
+- Sect life changes: heretical arts, enforcer work, different doors open and close.
+
+The path suits players who want the game leaning on them. Demon-Heart Palace is the
+extreme case — the strongest school in the game and the riskiest, built around
+self-damage, Hellfire, and detonation windows.
+
+## Body tempering
+
+Orthogonal to both: the quench/temper line trades resources for permanent flesh. Easy to
+miss — look for it once you can afford to spend Vitality on purpose.
