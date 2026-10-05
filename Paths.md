@@ -3,12 +3,16 @@
 ## Righteous 正道
 
 The default road. Sect standing, market access, tribulations only at realm boundaries.
-Slower, steadier, and nothing hunts you.
+Slower, steadier, and nothing hunts you. Time away pays through **seclusion** — your
+cultivation keeps running while you're gone.
 
 ## Demonic 魔道
 
-Faster and stronger — more stats, faster cultivation, richer kill insight, demon grounds
-to hunt in, and each school's kit twisted into a crueler shape. The price:
+Faster and stronger — more stats, richer kill insight, demon grounds to hunt in, and each
+school's kit twisted into a crueler shape. Cultivation crawls (a Demon-Heart doesn't
+cultivate at all), so a heretic grows by killing — and from Foundation Establishment, even
+while away: the **Blood Hunt** keeps fighting on its own for a while after you leave,
+weakened, light on loot, and dangerous to lose. The price:
 
 - **A tribulation at every breakthrough**, not just realm boundaries — and tribulations
   carry real kill-pressure by design.
