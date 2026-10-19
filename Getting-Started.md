@@ -2,14 +2,16 @@
 
 ## Your first life
 
-1. **Childhood.** Three narrative beats before character generation. Nothing shows you
-   numbers, so read the prose: risky choices read risky, and a rare few fates
-   end the run before it starts. Picks are permanent (no rerolling your way to a perfect
-   origin), but your childhood survives death and ascension.
-2. **Character.** Stats, heritage and school. Your school matters most: it fixes your
-   weapon affinity, your five starting techniques, an always-on kit, and your primary
-   element. See [[Schools]].
-3. **Cultivate.** Insight fills layers, and nine layers cross a realm. Breakthroughs never
+1. **Fate.** Your base stats, bonus points, spirit root and three heritage offers are rolled
+   first. You can reroll them a few times, then you choose a heritage.
+2. **Childhood.** Three story beats, told around what you rolled. Each card shows what it gives,
+   and every choice in a stage is worth the same: they differ in which stats they favor and what
+   else they bring, not in how much. A few are gambles with a range instead of fixed numbers.
+   Picks are permanent, and your childhood survives death and ascension.
+3. **Character.** Spend your bonus points, pick a school and name yourself. Your school matters
+   most: it fixes your weapon affinity, your five starting techniques, an always-on kit, and your
+   primary element. See [[Schools]].
+4. **Cultivate.** Insight fills layers, and nine layers cross a realm. Breakthroughs never
    fail. Bosses, tribulations and old age *can* stop you.
 
 ## The loop that works
