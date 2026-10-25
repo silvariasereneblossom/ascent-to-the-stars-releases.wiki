@@ -28,9 +28,21 @@ offers a reload when one lands.
 
 ## Saves
 
-Saves are local to the device (browser localStorage / the app's private storage), with
-5 slots plus the cross-life Soul. The Config tab can export a save as text or a file.
-There is no cloud sync, so export before switching devices.
+Saves live on the device (browser storage, or the app's private storage), with 5 slots plus the
+cross-life Soul. Browsers keep saves per web address, so the game at a different address starts empty.
+
+**Cloud Saves** (Config tab) keep your slots in step across the browser, Android and Windows. Press
+**Create a sync code** on one device, then **Use this code** with the same code on the others. There is
+no account and nothing personal is stored; anyone with the code can change your cloud saves, so keep it
+private. Your settings (music, volume, toggles) stay on each device.
+
+- Syncing happens when the game opens, every few minutes, and when you leave it. **Sync now** forces one.
+- If the same slot was played on two devices since they last synced, the game asks which one to keep. It
+  never overwrites one with the other on its own.
+- **Delete my cloud saves** erases everything stored under the code, and the code itself.
+
+Without the cloud, the Config tab still exports a save as text or a file (Cultivator Snapshot) for Load /
+Transfer a Save on another device.
 
 ## If an update seems stuck
 
